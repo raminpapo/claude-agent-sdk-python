@@ -1,0 +1,599 @@
+{
+  "repo_name": "claude-agent-sdk-python",
+  "repo_source": "http://local_proxy@127.0.0.1:32094/git/raminpapo/claude-agent-sdk-python",
+  "repo_fingerprint": "6f209075bc4a2991e53aae63991d949677c1e59f",
+  "generator_version": "1.0.0",
+  "generation_started": "2025-11-18T23:14:28.490782Z",
+  "files_scanned": 60,
+  "directories_scanned": 11,
+  "docs_created": 161,
+  "bytes_written": 1096091,
+  "words_estimated": 78990,
+  "file_map": [
+    {
+      "path": "pyproject.toml",
+      "size": 2496,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".toml"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1070,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ""
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 7820,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".md"
+    },
+    {
+      "path": ".gitignore",
+      "size": 424,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ""
+    },
+    {
+      "path": "CLAUDE.md",
+      "size": 677,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".md"
+    },
+    {
+      "path": "README.md",
+      "size": 8591,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".md"
+    },
+    {
+      "path": "examples/setting_sources.py",
+      "size": 5682,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "examples/streaming_mode_ipython.py",
+      "size": 8029,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "examples/max_budget_usd.py",
+      "size": 3068,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "examples/hooks.py",
+      "size": 12136,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "examples/mcp_calculator.py",
+      "size": 5870,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "examples/agents.py",
+      "size": 4261,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "examples/include_partial_messages.py",
+      "size": 1669,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "examples/system_prompt.py",
+      "size": 2553,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "examples/stderr_callback_example.py",
+      "size": 1304,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "examples/quick_start.py",
+      "size": 2075,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "examples/streaming_mode_trio.py",
+      "size": 2358,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "examples/plugin_example.py",
+      "size": 2164,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "examples/tool_permission_callback.py",
+      "size": 5417,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "examples/streaming_mode.py",
+      "size": 17605,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "examples/plugins/demo-plugin/commands/greet.md",
+      "size": 314,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".md"
+    },
+    {
+      "path": "tests/test_streaming_client.py",
+      "size": 33714,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "tests/test_client.py",
+      "size": 4555,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "tests/test_changelog.py",
+      "size": 3215,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "tests/conftest.py",
+      "size": 111,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "tests/test_types.py",
+      "size": 5706,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "tests/test_message_parser.py",
+      "size": 11338,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "tests/test_integration.py",
+      "size": 11028,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "tests/test_transport.py",
+      "size": 18286,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "tests/test_tool_callbacks.py",
+      "size": 16475,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "tests/test_subprocess_buffering.py",
+      "size": 12186,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "tests/test_errors.py",
+      "size": 1779,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "tests/test_sdk_mcp_integration.py",
+      "size": 9358,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "e2e-tests/test_structured_output.py",
+      "size": 6654,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "e2e-tests/test_hooks.py",
+      "size": 5087,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "e2e-tests/conftest.py",
+      "size": 775,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "e2e-tests/test_tool_permissions.py",
+      "size": 1430,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "e2e-tests/test_sdk_mcp_tools.py",
+      "size": 5482,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "e2e-tests/test_include_partial_messages.py",
+      "size": 5645,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "e2e-tests/test_stderr_callback.py",
+      "size": 1531,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "e2e-tests/test_dynamic_control.py",
+      "size": 2952,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "e2e-tests/test_agents_and_settings.py",
+      "size": 6161,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "e2e-tests/README.md",
+      "size": 2816,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".md"
+    },
+    {
+      "path": "src/claude_agent_sdk/py.typed",
+      "size": 0,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".typed"
+    },
+    {
+      "path": "src/claude_agent_sdk/client.py",
+      "size": 13926,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "src/claude_agent_sdk/__init__.py",
+      "size": 12494,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "src/claude_agent_sdk/_errors.py",
+      "size": 1579,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "src/claude_agent_sdk/_version.py",
+      "size": 71,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "src/claude_agent_sdk/query.py",
+      "size": 4530,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "src/claude_agent_sdk/types.py",
+      "size": 17392,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "src/claude_agent_sdk/_internal/client.py",
+      "size": 4620,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "src/claude_agent_sdk/_internal/__init__.py",
+      "size": 39,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "src/claude_agent_sdk/_internal/message_parser.py",
+      "size": 6544,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "src/claude_agent_sdk/_internal/query.py",
+      "size": 22015,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "src/claude_agent_sdk/_internal/transport/__init__.py",
+      "size": 1978,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "src/claude_agent_sdk/_internal/transport/subprocess_cli.py",
+      "size": 22609,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "scripts/update_version.py",
+      "size": 1263,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "scripts/generate_docs.py",
+      "size": 33015,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".py"
+    },
+    {
+      "path": "scripts/initial-setup.sh",
+      "size": 578,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ".sh"
+    },
+    {
+      "path": "scripts/pre-push",
+      "size": 723,
+      "is_binary": false,
+      "is_large": false,
+      "extension": ""
+    }
+  ],
+  "checksums": {
+    "pyproject.toml_docs.md": "1ae492b9a62a362f3645b54a7563f67a35c8838cba420c0d0d5b9913d1f9f310",
+    "pyproject.toml_kw.md": "7d9d457c701573a5330593868141a3acd197a2e685a03025c098379f0d6da404",
+    "LICENSE_docs.md": "822ce0f083b329a88fe617e136ddfc948f4921ce8e7a5180d7746c38450675ae",
+    "LICENSE_kw.md": "dbb87afcac7bdc41ae3ee2d6fb5778b8900418fb8881a84ad4fd15c9878e06fc",
+    "CHANGELOG.md_docs.md": "eb297e05122b0d25dd6474fc7a1cfa8f7215bd0a5ade8852e83eaff6c48253a5",
+    "CHANGELOG.md_kw.md": "d463a9ecac5fd5de528826bfdf40614a82492c639932ac21921e225a3e1e5518",
+    ".gitignore_docs.md": "9bb747db33f7f1a8f6d0d5495f8838e5f05fdc55dd256fc096a580e2709850c8",
+    ".gitignore_kw.md": "18efa1e5b66dd799a371ca116aa018b277bf7c4f095e25dcb665b62171d74975",
+    "CLAUDE.md_docs.md": "f1646217c2d7323aca4a8746b690359d269b6d5a2a81fa8da72a2f47e2ae641a",
+    "CLAUDE.md_kw.md": "05a91ae9352f3d71b44666449521348681b7eec3a4ed53ecd020cc63f5565084",
+    "README.md_docs.md": "3aee486c1298cb39180a9441a0f62609005704d2aa4cb7b1b742670342ab4075",
+    "README.md_kw.md": "d93f8f94422fe365d94ce58abdd6db877866b74f6ff7619c85d411ceb62e7b3b",
+    "examples/setting_sources.py_docs.md": "250d87b70f22f0d1eafa487d4571597988314fdb744347976d46b42b8d49ded7",
+    "examples/setting_sources.py_kw.md": "3efed7fd47c08954bcf935b7520eb584f6f076f0b3be4ad41bf3a77fdab9a8d4",
+    "examples/streaming_mode_ipython.py_docs.md": "7d5d734669b5f45b33e4f9619cfd5643dad530764a62c1812ea9e92fc6d2b25d",
+    "examples/streaming_mode_ipython.py_kw.md": "d753a428f3c85eeea9f6bd925b4e220a3c11a3842d56e45ea2dc2a5301a19c83",
+    "examples/max_budget_usd.py_docs.md": "3299de9fda9283ea27811fe25a92d01c89e61e6b1df74671534344e09f40ee9b",
+    "examples/max_budget_usd.py_kw.md": "9f8b50fb34c30e04b237aa4638d053fbe95737479e99a6a3a6c5b32de44cb3bc",
+    "examples/hooks.py_docs.md": "2303f54a82b56f8c7a7b57c368d7e1b31e5ce013927f4cbaea65cfbc9388f6f3",
+    "examples/hooks.py_kw.md": "3dda3fe2ecee132485b70ab77f5e20f7f21bce52f08fabb85a7a670077c57e15",
+    "examples/mcp_calculator.py_docs.md": "2e72299c5a4d7cd251ab37c95aec6886594cb25c0f01ffeb5ccbbdbe19351e14",
+    "examples/mcp_calculator.py_kw.md": "9a4f1e7ff9082741044ec2894d4d01c136c79dc7873f5439d5c8735974b4f9df",
+    "examples/agents.py_docs.md": "6fac0f78ae61ef75c926282b171a9cc576ed265f21d609fd71c8c76e971ab0ce",
+    "examples/agents.py_kw.md": "8c989473ceaebf8f23d6ade8555ffb2af966fcdb44fe5003086ce11b82493ce0",
+    "examples/include_partial_messages.py_docs.md": "7823927cee329afa8224ed5c35b387dddb90b81cc96431ea35b64f2ee4845d2a",
+    "examples/include_partial_messages.py_kw.md": "3f4a7bbc32b0c0578d72a6fbd0848a9c0215cc0caebbb8c51a1acf71532f8ee0",
+    "examples/system_prompt.py_docs.md": "4e5ed899236d7c20f7931e6b0ca518a2cd3fb7b0001d49c1a82840f32030a4dd",
+    "examples/system_prompt.py_kw.md": "fd04d2bceeaf9318479088ff92cf6858c4f294aabee7b9d27e59ce6183fdf62a",
+    "examples/stderr_callback_example.py_docs.md": "716872476289fa29a1cd44664859344d7973e2d81e52a015bad211cd5c62e921",
+    "examples/stderr_callback_example.py_kw.md": "c76da7d0777ccb12e5a4119e93f6fcbba2dbf2669f9bcd3f6f82cc6d03661908",
+    "examples/quick_start.py_docs.md": "c0a73d6099d95f8ba3c31b500a049ad3c799674266e8b5447898d15bfc305e3a",
+    "examples/quick_start.py_kw.md": "147e060279561e7175b6ca129b22bd05aa26de03217c0de6e26134acd576e3dd",
+    "examples/streaming_mode_trio.py_docs.md": "518e5e3cc5460d7ffd05ea0f52753675a8c89ad9ab7353587f4d6d5f74832d44",
+    "examples/streaming_mode_trio.py_kw.md": "02a50b6212747f2f3d31f908aba7739f11ea67a329782b6e665704d4f1ec28ab",
+    "examples/plugin_example.py_docs.md": "345f5b1331dcdd207b39a77a82c82f0452fe7183c18fbb53505d3c1a772076da",
+    "examples/plugin_example.py_kw.md": "de126593aeb9f8e1c9455efade686a023fee5aa7e2b7059a2228c82b2757ca2e",
+    "examples/tool_permission_callback.py_docs.md": "c2f5e37cbcaf64c80bca2561006f210745830f5c929848c8a9cc579e872f8ba3",
+    "examples/tool_permission_callback.py_kw.md": "ef696437f559358d99e1312beef40afd30ab470ead47383ace206083e2f0011c",
+    "examples/streaming_mode.py_docs.md": "8b77bcced164a08dd26ffd20fd3049e9e1adcee3933e4a114fc234d314307c98",
+    "examples/streaming_mode.py_kw.md": "9710e718b640b7343e828c7ab97fb37366c3f489e509bce1d7809a70e3bfd4a2",
+    "examples/plugins/demo-plugin/commands/greet.md_docs.md": "db7f300809aa1bdbc5cbdc1c304927a45101bb58882426db09265d9e71753d8b",
+    "examples/plugins/demo-plugin/commands/greet.md_kw.md": "4fc7b9302c80081a421d6705cdc1f5369565c047558e4563f4f4a693c71df3f1",
+    "tests/test_streaming_client.py_docs.md": "de07ba68f90795546c198d517b05c108b824b72bcc275c6865fc6b23b9f23bd0",
+    "tests/test_streaming_client.py_kw.md": "f2614c64b293ab1e64187e29291c474ac2379ad7a355b49c9e3b376673cf0017",
+    "tests/test_client.py_docs.md": "68c4ab5246564d173f4dda7a7afcddaaeda7352a3d243f0ed33eab8f32103711",
+    "tests/test_client.py_kw.md": "2d634491bf6f0579b0fd4aa481a0737f710b44cf64632ca9ddfbcf2898434aad",
+    "tests/test_changelog.py_docs.md": "33c937e305baf5bcdcaa122791e37064bfa0508c0aa979260dbe5e3d0ab87243",
+    "tests/test_changelog.py_kw.md": "c2d19559da5e1577ef337826b6fbe9ce72da9dbd9884d5d600a11473bfe85ee5",
+    "tests/conftest.py_docs.md": "0ffaa004849a1496e4d78a21a2fc4e8720553d0d1dc665e60bc2369dd4addd94",
+    "tests/conftest.py_kw.md": "db44c5ac7c06ab26eaf656591d93f3302eec8d95367fdef3cb24dc7bfee63b6e",
+    "tests/test_types.py_docs.md": "2bd1258599f814f300fc58ff1d64bdedd7aba080cad063ddb3497087e7e1a85e",
+    "tests/test_types.py_kw.md": "f7819710f67f8c47e3a34d4bd184b38d93b0c901427b504a5e37523323ee1bcf",
+    "tests/test_message_parser.py_docs.md": "33a022b8930f1577ef945ab233040e08f5bd614f6050868ea06bf2ed527186ce",
+    "tests/test_message_parser.py_kw.md": "83c93ba03a3f448315d0130935edd1832a8d90c8ca145d1591eba0e5d8274c96",
+    "tests/test_integration.py_docs.md": "3a5a61d783a0e34a4cf2ecb640185f9fc61643db917b96ab2e33f83ab4f75d9b",
+    "tests/test_integration.py_kw.md": "692eeb2c5af02d6eb1891e346ec3b851abd9e404fd124c04f29cd554499681b5",
+    "tests/test_transport.py_docs.md": "1905632247adc728ce8b271c1bb78fdc3b25b7d28ef9b63775020658284aae5e",
+    "tests/test_transport.py_kw.md": "991944ff479feaabdb7c6f8abdb76e0e30d4298cc3e7744344c32aca378b78ac",
+    "tests/test_tool_callbacks.py_docs.md": "f66220824ded5934ec57fcba5d093c637d8b617dc408d99595041690128244cb",
+    "tests/test_tool_callbacks.py_kw.md": "69a955f0eb647b1155c7d3beff47d647f930ca699e19058199b3c273fe72ac8c",
+    "tests/test_subprocess_buffering.py_docs.md": "2e6aedb0ea0b30bfcac3432b6748b89827c9bc1c40bcc382628483a743842983",
+    "tests/test_subprocess_buffering.py_kw.md": "50f01e6bf452d07e8059c567f2c8c38149da57d300432c44b8e55784e6a51a4c",
+    "tests/test_errors.py_docs.md": "f06ed53930d01aa3dabfce2db0a0e0929b805a9a422f895d503e7db6ae88d511",
+    "tests/test_errors.py_kw.md": "92cf756accf9d32cf57a41d819e29265f2dcdb82f78ebe97eb956effb947496c",
+    "tests/test_sdk_mcp_integration.py_docs.md": "2827cf1ad34878c96e643f0043684d4aa00dfb4c2912e413bc3f978b2430842d",
+    "tests/test_sdk_mcp_integration.py_kw.md": "3927aec6c6611b6ba8038d4fa704e4b19c804303b2769cda21023b9756573213",
+    "e2e-tests/test_structured_output.py_docs.md": "073f0314a5e9a32e22c7618e9363cb2c37f57e73e1e636703c1db89c3a8584ef",
+    "e2e-tests/test_structured_output.py_kw.md": "2c8c81e8e8ad6aa1b2b704c98095cfcef244de4d4e765cde8871565fd5d88f3a",
+    "e2e-tests/test_hooks.py_docs.md": "d285779fae18a1f7fffc0a0c0a808136cc87b4183d6c7719faac4091967ef42c",
+    "e2e-tests/test_hooks.py_kw.md": "e6acd109d79b2ac6f0159a100ad85821b6a4df723a70b7d6f29367f39d9041cc",
+    "e2e-tests/conftest.py_docs.md": "1c9ec55ea5db494a470a53b259e82ba73b5e76056d842a7f977c8ae616691cdc",
+    "e2e-tests/conftest.py_kw.md": "4512afc2e1ee5249caaa51fed5b5e4fb28344cd42773f15fda7d38f357feae43",
+    "e2e-tests/test_tool_permissions.py_docs.md": "499884e6ea8ee350c951641ce0ba1b48d0438158afec1ed174895d9704e53d3f",
+    "e2e-tests/test_tool_permissions.py_kw.md": "38ebb15bf691f964ece796feec66c76f974945179ef3bef599e447efaf681028",
+    "e2e-tests/test_sdk_mcp_tools.py_docs.md": "68550bd6bccb084ae7c11b6f2407971209503c063e007ef4f7a76db5e94d22d6",
+    "e2e-tests/test_sdk_mcp_tools.py_kw.md": "10938c726d46611447fe965df8a1b54102e6b6966ca4cc04bc899ddb425466ae",
+    "e2e-tests/test_include_partial_messages.py_docs.md": "29d867a2d72e83dbaa50b4b5d7ea9eb487d124d519e4ad739758e13eda193697",
+    "e2e-tests/test_include_partial_messages.py_kw.md": "9610f93c115f7cf8293f56eff5c8b3ab62a7c3903ea9d3cfa67cad2130a3a05c",
+    "e2e-tests/test_stderr_callback.py_docs.md": "43aecc5a93f990bc41126faec41c34c1152a68870f1c85d5d41996d4d03f6f81",
+    "e2e-tests/test_stderr_callback.py_kw.md": "b57c1e85c9d894c624531d1ec7df597a4a95a221b8388cfde43538a65d3e1121",
+    "e2e-tests/test_dynamic_control.py_docs.md": "08afc836f95565b295c9b87bd205e5042a4876b953c1610be1543a4854a73cf2",
+    "e2e-tests/test_dynamic_control.py_kw.md": "71653070f67f11eb3f7882275444401865fc3a89dc39d1ff6a03fc3a57cc5816",
+    "e2e-tests/test_agents_and_settings.py_docs.md": "daba25a6943e68aacef0f66ea8ec9b93053169144a0d32aafb0748dbc9500e21",
+    "e2e-tests/test_agents_and_settings.py_kw.md": "6573c56b791582207685362be901d78686052c9afe5582d468954b096de68a7e",
+    "e2e-tests/README.md_docs.md": "ce991674dec3ecad9c289487ccfc974365e35c36a8df87945eead6800effd6e5",
+    "e2e-tests/README.md_kw.md": "4d0cb9b92a6376e26e9461d2aab9f5326f53caea258ad45bc4a9d226361108b9",
+    "src/claude_agent_sdk/py.typed_docs.md": "b87f9c408fc251190398fc2ac57e13060e837d85f8edd8e02bc30735258cb1ef",
+    "src/claude_agent_sdk/py.typed_kw.md": "73b0d6a509d6ca3ec944770686ab4caa49f7c4eab874a87bf1e494ec24620a77",
+    "src/claude_agent_sdk/client.py_docs.md": "049c185bd9e495c04329bd47c5ae50b15f0ab79a6610b63e1071329574268f63",
+    "src/claude_agent_sdk/client.py_kw.md": "cc5b3f0dc787e42162d7d68068dc1946bd017f96ee3fde3b552aa31e32562ffe",
+    "src/claude_agent_sdk/__init__.py_docs.md": "ea04580ce526290d3dd04eab440198f8b6bf0406f9f1a3aa5fdc5d3cdf28ab11",
+    "src/claude_agent_sdk/__init__.py_kw.md": "f36a1809b510e49a166bb1c436ac44e122344914c855f8d10af19854cde84f58",
+    "src/claude_agent_sdk/_errors.py_docs.md": "77a13ec6d0c47fc3975767b1bd1d41925547769db29bc25adc3647eef9443429",
+    "src/claude_agent_sdk/_errors.py_kw.md": "edf6c315eaaca2124717616c1c1ed07a41c2d0f7e74197255b008539582a216e",
+    "src/claude_agent_sdk/_version.py_docs.md": "e414122b4b2c41d91f16f5ec233f1133e389e6bcfaa10959a6e75a9deaaa7172",
+    "src/claude_agent_sdk/_version.py_kw.md": "854e536236afa1eec7a0aca78a07eef51436725e37d11ae7063f7f4a1c585d8d",
+    "src/claude_agent_sdk/query.py_docs.md": "4148dbea00c621c7dd26a4f0bfd70a72dd5050dcc5e49e66e70b9667aee483d0",
+    "src/claude_agent_sdk/query.py_kw.md": "61efcaea8d4fc59a6e3a557b03f832beb8e8c16734c4deb7856d70271df0fd84",
+    "src/claude_agent_sdk/types.py_docs.md": "5806a1d68cbf9db7b45700e670f5658b8f787c98f331792b01f5a403ab1456bf",
+    "src/claude_agent_sdk/types.py_kw.md": "d8a35137593b482e0ab8b0e2ddc9aa29d0177417e5728c40e38654f6bef5a64b",
+    "src/claude_agent_sdk/_internal/client.py_docs.md": "94bdb5465bfb865db5b46d864a0794b089dbeb4036a80098bbea938693965f1e",
+    "src/claude_agent_sdk/_internal/client.py_kw.md": "6a1a2e17a6c54a943df83173e0e13ba13783a8d47315b57023c1e52cc6227d71",
+    "src/claude_agent_sdk/_internal/__init__.py_docs.md": "baab6a6a2cf162a698b62a4e1b24bd136f0abc4efb292476707ba12c4efda806",
+    "src/claude_agent_sdk/_internal/__init__.py_kw.md": "98af8eb9ef16e578cf9627c4ab555eb95ff0286d1ddfc04f570b52135d9a0ac6",
+    "src/claude_agent_sdk/_internal/message_parser.py_docs.md": "2d4eebc041d78f885bcb679e409e74bb4829c5e0a9af0f741adfed20a5bb5b76",
+    "src/claude_agent_sdk/_internal/message_parser.py_kw.md": "a1908d1c48e85b90a1076f6c1f327e329c99d53e97aab68fc5099858cf826bdf",
+    "src/claude_agent_sdk/_internal/query.py_docs.md": "1979781e7af256464cd44dc4a82201c5b819acbb7c485cfda688a75531022c46",
+    "src/claude_agent_sdk/_internal/query.py_kw.md": "b218ca516f15258571e2cbe4b81510c146523f82dd2212afe2ad0c9bb418f9c7",
+    "src/claude_agent_sdk/_internal/transport/__init__.py_docs.md": "02be4aa2d6496f18609e5e731eb6d071ea90b7a603cd34ff88d67abf03a8e075",
+    "src/claude_agent_sdk/_internal/transport/__init__.py_kw.md": "a210a61b3a800645cba16cbd29a654977d27b71371c70957dec159cef4f9a9d1",
+    "src/claude_agent_sdk/_internal/transport/subprocess_cli.py_docs.md": "6bf522cd15d0978f20b68c2699e372236d0bc8bf1c7ec9aeca917044eae02962",
+    "src/claude_agent_sdk/_internal/transport/subprocess_cli.py_kw.md": "54b5b1e200e4c5260c8e96100a7f0c48530f72978c8000e13f4f766a5d9dfa80",
+    "scripts/update_version.py_docs.md": "3a6a8cf30d53819a6682c870dca722eafef3552b06ba259f89e7853a3a60d94c",
+    "scripts/update_version.py_kw.md": "08f2e60d184deffc6fca6ef322f967490a01c71919fe3a9716c61a19eb8a184e",
+    "scripts/generate_docs.py_docs.md": "a0f8dbc95f9b987ea8fcaa7efff7fea22c0658c5a94d7c85a70adc0edf42817a",
+    "scripts/generate_docs.py_kw.md": "0c051192300f036028927b2553122514abe07eb23c1e47fa2df0eb1abfa67da4",
+    "scripts/initial-setup.sh_docs.md": "d491bd32c5b25552938f529afb322bc24641be421626a760a03189de645873ad",
+    "scripts/initial-setup.sh_kw.md": "56fcfbffa7a7fe4fc6b077253bff768afb90a144ee10b0107e127446aefb38f7",
+    "scripts/pre-push_docs.md": "a2994f62516579aab66fa11acb16003c83304d2d9fbcf84fb1232b0f6edfddb7",
+    "scripts/pre-push_kw.md": "2088cdda6831d2253876bc6e9dd1464f5a856f8228d4d98906262820cbbd2ef0",
+    "index.md": "9e2653dcfb8c801312bbe324f02a2b0a8142a243c6566df9141d423d004f3810",
+    "doc.md": "c79ae98147279821f55b9f8ee0b2e2ecc1bd5b65e3584411b7fa722dd217bbbf",
+    "sub.md": "6860233763173ba09155483fd48152097037a49904d1385e56d7184d2d49d6c4",
+    "e2e-tests/index.md": "ba7a362bca49e97fdfcfda86e06deaf134018b109c5656258b9dbeb6c9a6501b",
+    "e2e-tests/doc.md": "4e70ce690a74717da8401b716f111b71af5033372f8ebee06ee7d7709e721d78",
+    "e2e-tests/sub.md": "67635593b6ea812a8a0988579b59dec77fb10af8b950193a3b9d4136352d04eb",
+    "examples/index.md": "e5f2cdd0bad86fadadc38e1e4a201caa22d6661833b829e5ed61b6d9728cc76e",
+    "examples/doc.md": "be3e9eef3a6dd232a2039ca8a63532fd66bf3c3f03aaa1b9ecc9b5dcb4d2b6c6",
+    "examples/sub.md": "cd48eaa9179a403c57fcfde56fd687c20ad0bb4e031ce00c7a12ffc4cb0a2759",
+    "examples/plugins/index.md": "8533e9c55e15bb1298d0d3db21f6d1deaad1500e11717d2c34b6ab21d221f747",
+    "examples/plugins/doc.md": "111cbffc11331d837313e3a8cb847f0e27fd8f187c497dcd656e9224ea424a99",
+    "examples/plugins/sub.md": "9cb946e9d4dbb31880dff470ff4f7c3e2060b1bd0a5e292560ad8eb1f2574f8e",
+    "examples/plugins/demo-plugin/index.md": "e5a1c9f3102b4ae93581ebb3ee1b921ac5be688a1b10a196540338c1c82709fc",
+    "examples/plugins/demo-plugin/doc.md": "d1d53f9969ce73cd3de8820af3340155178e313d565c90b2697459182df63441",
+    "examples/plugins/demo-plugin/sub.md": "33914aaf1526b9eaaf4bd29dad73cca720fbaf73b23afe25a79aed36741eb00f",
+    "examples/plugins/demo-plugin/commands/index.md": "1af3a1cfb86705bbd79e585a6c9a6974b17a755f276340674bf19b523e7e3f03",
+    "examples/plugins/demo-plugin/commands/doc.md": "c84c40d3ef973b3f3ad0bee5b80a09aa61a448e1efccdb6db2c00efab5b1e15c",
+    "examples/plugins/demo-plugin/commands/sub.md": "31d62547ebc1b546b6d86709b95b35e92c2bfc23467bdd3f7d8d51d7131c1dbe",
+    "scripts/index.md": "3021cccc61e2db58b229c27fc1037ff072450f9e6f0a77f8fb10be0bf5e79f41",
+    "scripts/doc.md": "f5012603be4bc28bb43287488509f4188194559b4eb62c9e08c92532410803a5",
+    "scripts/sub.md": "3274177cdd03587f10c769fcf02cddcf1e2cc98f0e95f827f02aba13ebd3fa49",
+    "src/index.md": "55a0c0d29c2279f5090d600b97b5f4461e652e15a8e9d65266d54334f1d056c7",
+    "src/doc.md": "f0f3ad8dc85aa61f5dcd74bd5a9d359e0c3a70f0e33aff5d8ac6d070a91c1320",
+    "src/sub.md": "4a8836e4d9f3a33af64392a7e5ca140dcb565a10b747da55a2dc77ea2132937e",
+    "src/claude_agent_sdk/index.md": "ec9527a94808af82b7ea457b73282afe33798ac08b449f8982c800d59270652b",
+    "src/claude_agent_sdk/doc.md": "bd323a5445bd821731f1bbc56254224bd9efc58e1d646bd8a59b74b5d321af87",
+    "src/claude_agent_sdk/sub.md": "1ac161b258f3ede478ba08c57af36cf432d8f044f09f51a3b7d33e5117fc69a2",
+    "src/claude_agent_sdk/_internal/index.md": "736a243854b4c49f74f348439e2f923e160e05515cacd984fbffd48851f84101",
+    "src/claude_agent_sdk/_internal/doc.md": "7fd329edbbb313fa71542e1c9bb731610ed04b34aa744e16966db387c3d37159",
+    "src/claude_agent_sdk/_internal/sub.md": "9e9d6bc82161b1b2c2a64900c5fdc2e65ca75f3b90aa1cc0db3ddfd9a3ea0d1f",
+    "src/claude_agent_sdk/_internal/transport/index.md": "8275b087686e729144e39d408c9767f99726a941b89d5e295b53b8bc3d43356d",
+    "src/claude_agent_sdk/_internal/transport/doc.md": "e8231c34e5a96e7696e3654f848b7f91d1c6bd474fe6020aa0c84311aaa149a0",
+    "src/claude_agent_sdk/_internal/transport/sub.md": "94e5c17fa62bfd6b4f3c4fa23e03d5327dcce46428daeb63ab35ca14ffa22ed0",
+    "tests/index.md": "d4cc9cec17bdcf0dc827b42f48296e265b4b4e064d46e77c340a5120cf9839c0",
+    "tests/doc.md": "3579fd04b92f74cfa22bb753db294325c1d1abd14bc6ea5404089186d5c90ffb",
+    "tests/sub.md": "9dd3437228ed80901783b06746f9df2232ccef9a5f331dafd5ad2175402c7b74",
+    "keywords.md": "7b6d7ec08ad173d0d7164c66a71297f0b877089e95df2ba0461701b0646a8f96",
+    "comprehensive_book.md": "48351bb8a3d790fb4efedff0b6eee4704e515a75c781a38569b2e6c65df31d36",
+    "verification_report.md": "2761fcfe2b917ec95f143e1daaba5eab705704ceb3c7af33b09b6d7fa91f0170",
+    "README.md": "31de7544236491c786596d6262292dbd4d123a2789580640ea7629d12019cd48"
+  },
+  "errors": [],
+  "generation_completed": "2025-11-18T23:14:28.680963Z",
+  "status": "completed"
+}
